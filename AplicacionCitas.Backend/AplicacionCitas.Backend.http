@@ -1,0 +1,6 @@
+@AplicacionCitas.Backend_HostAddress = http://localhost:5015
+
+GET {{AplicacionCitas.Backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
